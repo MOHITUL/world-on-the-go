@@ -1,0 +1,11 @@
+.country {
+    border: 3px solid salmon;
+    margin: 30px;
+    padding: 30px;
+    border-radius: 10px;
+
+}
+
+.country-visited{
+    background-color: gray;
+}
